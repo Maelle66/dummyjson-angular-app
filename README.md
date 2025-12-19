@@ -1,59 +1,98 @@
-# DummyjsonAngularApp
+# 🧩 DummyJSON Angular App
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.1.
+Application Angular front-end complète qui consomme l'API DummyJSON pour afficher des utilisateurs, leurs posts et les commentaires associés.
 
-## Development server
+## 🎯 Aperçu
 
-To start a local development server, run:
+Cette application Angular permet de naviguer à travers des utilisateurs, consulter leurs posts et lire les commentaires associés. Elle démontre l'utilisation des concepts Angular modernes avec une architecture propre et maintenable.
+
+## ✨ Fonctionnalités
+
+### 🏠 Page d'accueil
+- ✅ Liste de tous les utilisateurs
+- ✅ Affichage des informations de base (nom, email, photo)
+- ✅ Navigation vers le profil détaillé de chaque utilisateur
+
+### 👤 Page de détails utilisateur
+- ✅ Affichage complet des informations utilisateur
+- ✅ Liste des posts publiés par l'utilisateur
+- ✅ Navigation vers les détails de chaque post
+
+### 📝 Page globale des posts
+- ✅ Liste de tous les posts disponibles
+- ✅ Affichage de l'auteur pour chaque post
+- ✅ Navigation vers le profil de l'auteur ou vers le post
+
+### 📄 Page de détails d'un post
+- ✅ Contenu complet du post
+- ✅ Informations sur l'auteur
+- ✅ Liste des commentaires avec le nom des auteurs
+- ✅ Statistiques (vues, réactions)
+- ✅ Tags associés au post
+
+## 🛠️ Technologies utilisées
+
+- **Angular 17+** - Framework principal
+- **TypeScript** - Langage de programmation
+- **RxJS** - Gestion des flux asynchrones
+- **Angular Router** - Navigation entre les pages
+- **HttpClient** - Consommation de l'API REST
+- **CSS3** - Stylisation
+
+### Principes appliqués
+
+- **Separation of Concerns** : séparation claire entre modèles, services et composants
+- **Single Responsibility** : chaque service a une responsabilité unique
+- **DRY (Don't Repeat Yourself)** : réutilisation maximale du code
+- **Standalone Components** : utilisation des composants standalone d'Angular 17+
+
+## 📦 Installation
+
+### Prérequis
+
+- Node.js (version 18 ou supérieure)
+- npm
+- Angular CLI
+
+### Étapes d'installation
+
+1. **Cloner le repository**
+```bash
+git clone https://github.com/votre-username/dummyjson-angular-app.git
+cd dummyjson-angular-app
+```
+
+2. **Installer les dépendances**
+```bash
+npm install
+```
+
+## 🚀 Lancement
+
+### Mode développement
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+L'application sera accessible sur `http://localhost:4200`
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+### Mode développement avec ouverture automatique
 
 ```bash
-ng generate component component-name
+ng serve --open
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## 🌐 API utilisée
 
-```bash
-ng generate --help
-```
+Ce projet utilise l'API **DummyJSON** qui fournit des données factices pour le développement.
 
-## Building
+**Base URL** : `https://dummyjson.com`
 
-To build the project run:
+## 👨‍💻 Auteur : Maelle
 
-```bash
-ng build
-```
+## 🙏 Remerciements
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- [DummyJSON](https://dummyjson.com) pour l'API gratuite
+- [Angular](https://angular.io) pour le framework
+- La communauté Angular pour les ressources et la documentation

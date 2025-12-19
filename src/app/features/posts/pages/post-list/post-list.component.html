@@ -1,0 +1,23 @@
+<div class="container">
+  <h1>Tous les posts</h1>
+
+  <div *ngIf="loading" class="loading">Chargement...</div>
+
+  <div class="posts-grid" *ngIf="!loading">
+    <div class="post-card" *ngFor="let post of posts">
+      <h3 [routerLink]="['/posts', post.id]">{{ post.title }}</h3>
+      <p>{{ post.body }}</p>
+      <div class="post-footer">
+        <span class="author" [routerLink]="['/users', post.userId]">
+          Par: {{ getUserName(post.userId) }}
+        </span>
+        <span class="stats">
+          👁️ {{ post.views }} | ❤️ {{ post.reactions }}
+        </span>
+      </div>
+      <div class="tags">
+        <span class="tag" *ngFor="let tag of post.tags">#{{ tag }}</span>
+      </div>
+    </div>
+  </div>
+</div>

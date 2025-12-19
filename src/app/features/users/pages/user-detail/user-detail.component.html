@@ -1,0 +1,29 @@
+<div class="container" *ngIf="user">
+  <div class="user-header">
+    <img [src]="user.image" [alt]="user.firstName + ' ' + user.lastName">
+    <div class="user-info">
+      <h1>{{ user.firstName }} {{ user.lastName }}</h1>
+      <p>Email: {{ user.email }}</p>
+      <p>Téléphone: {{ user.phone }}</p>
+      <p>Username: {{ user.username }}</p>
+    </div>
+  </div>
+
+  <h2>Posts de {{ user.firstName }}</h2>
+
+  <div *ngIf="loading">Chargement des posts...</div>
+
+  <div class="posts-list" *ngIf="!loading">
+    <div class="post-card" *ngFor="let post of posts"
+         [routerLink]="['/posts', post.id]">
+      <h3>{{ post.title }}</h3>
+      <p>{{ post.body }}</p>
+      <div class="post-meta">
+        <span>👁️ {{ post.views }}</span>
+        <span>❤️ {{ post.reactions }}</span>
+      </div>
+    </div>
+  </div>
+
+  <button routerLink="/" class="btn-back">← Retour à la liste</button>
+</div>
